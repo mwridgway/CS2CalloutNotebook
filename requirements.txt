@@ -1,0 +1,8 @@
+jupyterlab>=4,<5
+ipywidgets>=8.1
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.22
+python-dotenv>=1.0
